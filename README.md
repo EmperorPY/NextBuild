@@ -9,7 +9,7 @@ NextBuild is a desktop app that gives you a random project idea. You type in a p
 ## Features
 
 * A library of 500 project ideas stored in a JSON file, across 3 difficulty levels and 6 categories (general, web, game, data, mobile and systems).
-* Filters by programming language and difficulty, then picks one random match.
+* Filters by programming language, category and difficulty, then picks one random match.
 * Shows the project title, difficulty, supported languages and category.
 * Friendly error message in red when nothing matches, to catch spelling mistakes.
 * Modern dark-mode interface built with CustomTkinter, and the Enter key works as a shortcut for the Generate button.
@@ -40,7 +40,6 @@ Python, CustomTkinter, json, random, os.
 ## Future improvements
 
 * Dropdown menus instead of typing the language and difficulty.
-* Save favourite projects to a file.
 
 ## Why did I build this?
 
